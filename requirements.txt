@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+librosa
+scipy
+scikit-learn
+pydub
+numpy
+tensorflow
+python-multipart
